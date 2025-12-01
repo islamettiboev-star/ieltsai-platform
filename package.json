@@ -1,0 +1,20 @@
+{
+  "name": "ielts-ai-platform",
+  "version": "1.0.0",
+  "description": "Ultra-modern IELTS learning platform with AI",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build needed'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.4",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "@vercel/node": "^3.0.7"
+  }
+}
+
